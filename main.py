@@ -7,15 +7,21 @@ client = OpenAI(
     api_key= os.getenv("GROQ_API_KEY"),
     base_url= "https://api.groq.com/openai/v1"
 )
-
+"""
 models = client.models.list()
 for model in models.data:
     print(model.id)
 """
 response = client.responses.create(
     model= "openai/gpt-oss-120b",
-    input= "ask me one junior python developer interview question."
+    instructions= "You are a professional technical interviewer.",
+    input= [
+        {
+            "role" : "user",
+            "content" : "Ask me one junior cpp developer interview question."
+        }
+    ],
+    max_output_tokens= 500
 )
 
 print(response.output_text)
-"""
