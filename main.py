@@ -21,7 +21,8 @@ response = client.responses.create(
             "content" : "Ask me one junior cpp developer interview question."
         }
     ],
-    max_output_tokens= 500
+    max_output_tokens= 500,
+    temperature= 2
 )
 
 print(response.output_text)
