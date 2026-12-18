@@ -14,7 +14,7 @@ for model in models.data:
 """
 response = client.responses.create(
     model= "openai/gpt-oss-120b",
-    instructions= "You are a professional technical interviewer.",
+    instructions= os.getenv("INSTRACTIONS"),
     input= [
         {
             "role" : "user",
