@@ -25,4 +25,8 @@ response = client.responses.create(
     temperature= 2
 )
 
-print(response.output_text)
+print("Interviewer:", response.output_text)
+print("\n---Response Information---", sep='\n')
+print("ID:", response.id)
+print("Model:", response.model)
+print("Status:", response.status)
