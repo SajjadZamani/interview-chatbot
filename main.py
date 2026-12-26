@@ -48,7 +48,7 @@ response = client.responses.create(
 )
 
 print("Interviewer:", response.output_text)
-print("\n---Response Information---", sep='\n')
+print("\n---Response Information---")
 print("ID:", response.id)
 print("Model:", response.model)
 print("Status:", response.status)
